@@ -1,5 +1,7 @@
 **Blockchain Definition**
 
+The blockchain is a decentralized ledger, or list, of all transactions across a peer-to-peer network. 
+
 Lee Braine, a computer science PhD in the CTO’s office at Barclays, defines blockchain as: “... a way of chunking transactions into a batch, called a block, and then a way of hashing them with the previous block to ensure immutability.”
 
 Some of the most useful elements of a blockchain such as bitcoin’s include these:
