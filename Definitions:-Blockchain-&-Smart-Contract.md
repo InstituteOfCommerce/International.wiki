@@ -18,6 +18,7 @@ that provides for automatic performance of the requirements of such term by an e
 
 ## Legal Resources
 Links
+* Explanatory LawChain Article: https://medium.com/@dazza/law-itself-is-the-killer-blockchain-app-5ccf7d86d8d8#.mh4hry9nv 
 * Article on Blockchain for Legislation: https://medium.com/@dazza/law-itself-is-the-killer-blockchain-app-5ccf7d86d8d8#.1qlpqysry
 * Biography Margo H. K. Tank: http://www.buckleysandler.com/professionals-bio-detail/margo-h-k-tank 
 
