@@ -22,7 +22,7 @@ a.	Establish a single version of transaction truth
 b.	Reduce or eliminate the need for centralized third parties
 c.	Open the door to the autonomous agents, processes, and organizations implied by smart contract technology
 
-Richard Brown, head of technology for R3, a private company funded by a consortium of banks focused on blockchain standards, added a bit more to the definition. The term blockchain, he noted, doesn’t just refer to the public shared, anonymous ledger that bitcoin uses. The bitcoin blockchain architecture could be decomposed, and the useful parts could become “building blocks from which you can build new things. You don’t need to have the bitcoin problem statement.”
+Richard Brown, head of technology for R3, a private company funded by a consortium of banks focused on blockchain standards, notes that Blockchain doesn’t just refer to the public shared, anonymous ledger that bitcoin uses. The bitcoin blockchain architecture could be decomposed, and the useful parts could become “building blocks from which you can build new things. You don’t need to have the bitcoin problem statement.”
 
 **What If?**
 
